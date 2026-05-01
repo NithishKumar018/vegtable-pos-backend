@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "21451000000017001",
+      "name": "jjbackend",
+      "domain": {
+        "id": "50041751159",
+        "name": "jjbackend-60046583950.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60046583950",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
